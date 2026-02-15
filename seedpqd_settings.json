@@ -1,0 +1,1 @@
+{"Fs": 5000, "N": 100, "class_names": ["Pure_Sinusoidal", "Sag", "Swell", "Interruption", "Transient", "Oscillatory_Transient", "Harmonics", "Harmonics_with_Sag", "Harmonics_with_Swell", "Flicker", "Flicker_with_Sag", "Flicker_with_Swell", "Sag_with_Oscillatory_Transient", "Swell_with_Oscillatory_Transient", "Sag_with_Harmonics", "Swell_with_Harmonics", "Notch"]}
